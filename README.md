@@ -16,6 +16,7 @@ Below are the version outputs from my local development environment (Part 2):
 # git version 2.55.0.windows.4
 # python 3.13.15
 # code 1.142.0
+```
 
 ## Reflection
 
