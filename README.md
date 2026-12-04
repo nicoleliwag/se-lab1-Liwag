@@ -23,7 +23,8 @@ Below are the version outputs from my local development environment (Part 2):
 The AI got the basic math right by adding the grades together and dividing by the total number of items. However, it left out a check for an empty list, which caused an error instead of returning `0` as required by the lab rules. I had to add that check myself so the function would work safely in all cases.
 
 **2. Why should you write tests before trusting AI-generated code?**
-AI can write code that looks correct at first glance, but it often misses special cases or specific rules for a project. Writing tests lets me check if the code actually works the way it is supposed to before I rely on it. It also helps me catch bugs early and makes sure I truly understand what the code is doing.
+Most of the time there are instances where the AI-generated code looks completely accurate when it is really not when tested. Running tests can help us verify if the generated code works accurately and fix the bugs as early as possible. This way, we can be confident with our program handles all cases properly and that we truly understand the code we are submitting.
+
 
 **3. Why does it matter that your commits show your real name and email?**
-Showing my real name and email links my work directly to my GitHub account so my instructor and future teammates know who made each change. It also builds accountability, since every commit is a clear record of my own contributions. In real software projects, having accurate commit details keeps team history organized and trustworthy.
+Showing my real name and email helps my professor and teammates identify who made the changes. So in case anything bad happens, I would also know which commit caused the issue and take responsibility for fixing it. This also shows my contributions, especially when working on group projects.
